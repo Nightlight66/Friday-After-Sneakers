@@ -113,13 +113,6 @@ composer run dev
 
 Aplikasi dapat diakses melalui `http://127.0.0.1:8000`.
 
-## Akun Admin Seeder
-
-Seeder menyediakan akun admin bawaan:
-
-- Email: `admin@example.com`
-- Password: `password`
-
 ## Perintah Pengujian
 
 ```bash
